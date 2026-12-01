@@ -1,0 +1,37 @@
+/* Mengatur tata letak dasar halaman */
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  text-align: center;
+}
+
+/* Mengatur judul utama */
+h1 {
+  margin-bottom: 24px;
+  font-size: 2rem;
+  color: #111827;
+}
+
+/* Mengatur gambar agar lebih enak dipandang */
+.gambar-profil {
+  display: block;
+  width: 100%;
+  max-width: 360px;       /* Membatasi lebar agar tidak terlalu besar */
+  aspect-ratio: 4 / 5;     /* Menjaga proporsi potret yang nyaman dilihat */
+  object-fit: cover;       /* Mengisi bingkai tanpa membuat gambar gepeng */
+  object-position: top;    /* Memastikan bagian kepala/wajah tidak terpotong */
+  margin: 0 auto;          /* Menengahkan gambar secara horizontal */
+  border-radius: 18px;     /* Sudut membulat yang modern */
+  border: 4px solid #ffffff;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek halus saat kursor diarahkan ke gambar */
+.gambar-profil:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.2);
+}
