@@ -1,0 +1,15 @@
+body{
+    background-color:rgb(63, 56, 56);
+}
+h1{
+    color : aqua;
+    text-align : center;
+    font-size: 50px;
+}
+p{
+    margin-left : 30px;
+    color : white
+}
+h2{
+    color : aqua
+}
